@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Jenni</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <main class="scene">
+    <section class="envelope-stage" aria-label="Carta interactiva">
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-expanded="false" aria-label="Abrir carta">
+        <div class="envelope-back"></div>
+
+        <!-- Carta que sube al abrir el sobre -->
+        <article class="letter" id="letter">
+          <div class="letter-inner">
+            <span class="badge">Lo hice para expresar todo lo que siento por ti</span>
+            <h1>Para ti, Jenni</h1>
+
+            <p>
+              Hice esto porque necesito decirte algo muy importante y quiero expresar todo lo que siento por ti y que entiendas todo de una vez.
+            </p>
+            <p>
+              (El texto es largo)
+            </p>
+            <p>
+              No se por donde empiezo, pero vayamos desde el principio, desde que te conoci nunca crei que ibamos a estar juntos, todavia recuerdo que estaba muy nervioso cuando te hable por primera vez, tambien recuerdo que estaba super emocionado por conocerte y cuando sin querer no querias contestarme y yo me puse triste, pero ahora ver que estamos compartiendo momentos juntos y que estamos construyendo algo bonito me emociono mucho muucho y es hermoso recordar cuando planeamos nuestra primera cita, ese dia lo recuerdo como si fuera ayer, estabas super hermosa, yo un poco nervioso y luego se me paso y platicamos mas y nos empezamos a gustar poco a poco. Empecé a conocerte mas y al dia de hoy me doy cuenta que elegirte todos los dias es la mejor decision que puedo tomar... Algo que quiero decrite es que yo por ti haria lo que nadie hace por nadie mas, por ti iria a lugares que no se atreveria nadie a ir y te doy mi vida entera si es necesario. Si pudiera te prestaria mis ojos para que te des cuenta de lo hermosa que eres para mi y que vales mucho mucho mas de lo que imaginas.... 
+            </p>
+            <p>
+              En este tiempo que llevo saliendo contigo han habido desacuerdos entre los dos y quiero pedirte disculpas por esos momentos en donde te hice pensar que solo queria estar contigo para aprovecharme de ti, en realidad lo que en verdad quiero es poder seguir estando a tu lado, estoy consiente que en algun momento puede fallar todo pero quiero quedarme incluso en los problemas grandes.... Se que tienes miedo de confiar por lo que te ha pasado, si te soy sincero yo igual tengo miedo de todo, hoy tuve miedo de perderte por lo que dije, no debo de pensar en eso pero lo hago para no volver a cometerlo, pero a que va todo esto? Diras tu, lo que quiero hacer es enseñarte que no vengo con intenciones malas por que yo se como se siente todo eso y quiero cuidarte de eso, quiero ser tu refugio y si alguna vez dudas de mi amor hacia a ti, ven a esta carta y veras que por ti hago este tipo de cosas, por ti me atrevo a hacer cualquier tonteria para que te sientas mal. Tambien quiero decir algo, las cosas que te digo de, quiero tener una casa, unos hermosos hijos y una vida contigo son verdad, se que alguien ya te habia hecho esa promesa pero yo sere el que te demuestre que estoy aqui para hacerte sentir bien como lo eh estado haciendo, te super amo y no podria vivir sin ti, por eso te pido una sola cosa: CONFIA EN MI (Se que al principio puedes dudar pero yo mismo te hare ver que tomar esa decision no es la peor) Te amo mucho mi muñequita bonita. Nunca dudes del amor que siento por ti, todo estara bien. 
+            </p>
+
+            <!-- Boleto canjeable al final de la carta -->
+            <div class="voucher" role="region" aria-label="Boleto de regalo">
+              <span class="voucher-label">Boleto especial</span>
+              <p class="voucher-text">
+                Toma captura y te compro un maquillaje.
+              </p>
+              <span class="voucher-note">Válido cuando tú quieras · Sin prisas</span>
+            </div>
+
+            <p class="dedication">
+              De: alguien que te quiere &middot; Para: alguien muy especial
+            </p>
+          </div>
+        </article>
+
+        <div class="envelope-front"></div>
+        <div class="envelope-flap" id="flap"></div>
+
+        <!-- Sello con guiño rosa / brillo -->
+        <div class="seal" id="seal" aria-hidden="true">✨</div>
+      </div>
+
+      <p class="hint" id="hint">Toca el sobre para abrirlo</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
